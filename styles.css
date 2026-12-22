@@ -25,6 +25,22 @@
 
 * { box-sizing: border-box; }
 
+/* ============ Logo-icoon ============ */
+
+.logo-icon {
+  height: 2rem;
+  width: auto;
+  display: block;
+  flex-shrink: 0;
+}
+
+.footer-logo {
+  height: 2.5rem;
+  width: auto;
+  display: block;
+  margin-bottom: 1rem;
+}
+
 html { scroll-behavior: smooth; }
 
 body {
