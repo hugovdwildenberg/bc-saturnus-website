@@ -464,3 +464,36 @@ section:not(.hero) .btn-secondary:hover {
   background: var(--navy);
   color: var(--white);
 }
+
+/* ============ Sfeerbeeld (optie A) ============ */
+
+.feature-image {
+  padding: 0;
+}
+
+.feature-image img {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 20px rgba(15, 37, 71, 0.12);
+}
+
+.feature-image figcaption {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--anthracite);
+  margin-top: 0.75rem;
+  font-style: italic;
+}
+
+/* ============ Hero met achtergrondfoto (optie B — nog niet actief) ============ */
+
+.hero--with-image {
+  background:
+    linear-gradient(135deg, rgba(15, 37, 71, 0.85) 0%, rgba(10, 26, 51, 0.9) 100%),
+    url('images/hero-badminton.jpg') center/cover no-repeat;
+}
+
+.hero--with-image::before { display: none; }
