@@ -2,10 +2,147 @@
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
-    <title>BC Saturnus</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BC Saturnus - Badmintonvereniging</title>
+    <meta name="description" content="Badmintonvereniging BC Saturnus - gezellig badmintonnen voor jong en oud.">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Welkom bij BC Saturnus</h1>
-    <p>De testsite is live!</p>
+
+    <!-- ============ HEADER ============ -->
+    <header class="site-header">
+        <div class="container">
+            <a href="#" class="logo">BC <span>Saturnus</span></a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#nieuws">Nieuws</a></li>
+                    <li><a href="#trainingstijden">Trainingstijden</a></li>
+                    <li><a href="#lid-worden">Lid worden</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+        <div class="container">
+            <span class="badge">Badminton in de regio</span>
+            <h1>Welkom bij <span>BC Saturnus</span></h1>
+            <p>Gezellig badmintonnen voor jong en oud. Of je nu net begint of al jaren speelt: bij ons vind je een team dat bij je past.</p>
+            <a href="#lid-worden" class="btn btn-primary">Word lid</a>
+            <a href="#trainingstijden" class="btn btn-secondary">Bekijk trainingstijden</a>
+        </div>
+    </section>
+
+    <!-- ============ NIEUWS ============ -->
+    <section id="nieuws">
+        <div class="container">
+            <div class="section-title">
+                <h2>Laatste nieuws</h2>
+                <p>Blijf op de hoogte van wat er speelt binnen de vereniging.</p>
+            </div>
+            <div>
+                <article class="news-item">
+                    <div class="date">Nog geen datum</div>
+                    <h3>Nieuwsbericht 1</h3>
+                    <p>Hier komt het eerste nieuwsbericht. Later kun je dit eenvoudig beheren via het CMS.</p>
+                </article>
+                <article class="news-item">
+                    <div class="date">Nog geen datum</div>
+                    <h3>Nieuwsbericht 2</h3>
+                    <p>Hier komt het tweede nieuwsbericht. Ook dit wordt straks beheerbaar door redacteuren.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ TRAININGSTIJDEN ============ -->
+    <section id="trainingstijden" class="bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Trainingstijden</h2>
+                <p>Onze trainingen vinden plaats in de sporthal.</p>
+            </div>
+            <table class="schedule">
+                <thead>
+                    <tr>
+                        <th>Dag</th>
+                        <th>Tijd</th>
+                        <th>Groep</th>
+                        <th>Locatie</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Maandag</td>
+                        <td>19:00 - 20:30</td>
+                        <td>Senioren</td>
+                        <td>Sporthal</td>
+                    </tr>
+                    <tr>
+                        <td>Woensdag</td>
+                        <td>18:30 - 20:00</td>
+                        <td>Jeugd</td>
+                        <td>Sporthal</td>
+                    </tr>
+                    <tr>
+                        <td>Donderdag</td>
+                        <td>19:30 - 21:00</td>
+                        <td>Senioren</td>
+                        <td>Sporthal</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- ============ LID WORDEN ============ -->
+    <section id="lid-worden">
+        <div class="container">
+            <div class="section-title">
+                <h2>Lid worden</h2>
+                <p>Nieuwsgierig? Kom een keer vrijblijvend meetrainen!</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>1. Kom kijken</h3>
+                    <p>Kom langs tijdens een training en ervaar de sfeer bij BC Saturnus.</p>
+                </div>
+                <div class="card">
+                    <h3>2. Meld je aan</h3>
+                    <p>Vul het inschrijfformulier in en meld je aan bij de trainer.</p>
+                </div>
+                <div class="card">
+                    <h3>3. Speel mee</h3>
+                    <p>Je kunt direct meespelen. Wij regelen de rest!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>BC SATURNUS</h4>
+                    <p>Badmintonvereniging voor jong en oud.</p>
+                </div>
+                <div>
+                    <h4>CONTACT</h4>
+                    <p>E-mail: <a href="mailto:info@bcsaturnus.nl">info@bcsaturnus.nl</a></p>
+                </div>
+                <div>
+                    <h4>LOCATIE</h4>
+                    <p>Sporthal<br>[adres]<br>[postcode en plaats]</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 BC Saturnus. Alle rechten voorbehouden.
+            </div>
+        </div>
+    </footer>
+
 </body>
 </html>
