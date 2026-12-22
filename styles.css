@@ -25,6 +25,15 @@
 
 * { box-sizing: border-box; }
 
+/* ============ Logo-icoon ============ */
+
+.logo-icon {
+  height: 2rem;
+  width: auto;
+  display: block;
+  flex-shrink: 0;
+}
+
 /* ============ Logo-icoon in footer ============ */
 
 .footer-brand {
