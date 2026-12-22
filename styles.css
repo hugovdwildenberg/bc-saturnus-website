@@ -4,7 +4,7 @@
    Fonts: Orbitron (titels/logo), Inter (body)
    ============================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600;700;900&display=swap');
 
 :root {
   --navy: #0f2547;
@@ -15,7 +15,8 @@
   --grey-light: #f4f6fa;
   --white: #ffffff;
 
-  --font-heading: 'Orbitron', 'Eurostile', sans-serif;
+  --font-display: 'Michroma', 'Eurostile', sans-serif;   /* titels: logo + hero-titel */
+  --font-heading: 'Inter', 'Eurostile', sans-serif;       /* kopjes, knoppen, badges etc. */
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
 
   --radius: 8px;
@@ -40,6 +41,12 @@ h1, h2, h3, h4 {
   color: var(--navy);
   line-height: 1.2;
   margin-top: 0;
+}
+
+h1 {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 400;
 }
 
 h1 { font-size: 2.5rem; font-weight: 900; }
@@ -83,8 +90,8 @@ a:hover { color: var(--yellow-dark); }
 }
 
 .logo {
-  font-family: var(--font-heading);
-  font-weight: 900;
+  font-family: var(--font-display);
+  font-weight: 400;
   font-size: 1.5rem;
   color: var(--white);
   letter-spacing: 1px;
