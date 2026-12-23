@@ -102,6 +102,10 @@
             <div class="note">
                 <p><strong>Let op:</strong> op woensdagavond wordt er soms RBB-competitie gespeeld in Ulvenhout (Sporthal Jeugdland). Meer informatie hierover vind je bij <a href="#competitie">Competitie</a>.</p>
             </div>
+                        <div class="note" id="geen-speelavonden-note" hidden>
+                <p><strong>Geen speelavond op:</strong></p>
+                <ul class="no-play-list" id="geen-speelavonden-list"></ul>
+            </div>
         </div>
     </section>
 
@@ -211,6 +215,32 @@
             </div>
         </div>
     </footer>
+
+    <script>
+    (async function () {
+      const noteEl = document.getElementById('geen-speelavonden-note');
+      const listEl = document.getElementById('geen-speelavonden-list');
+      if (!noteEl || !listEl) return;
+
+      try {
+        const res = await fetch('/content/speeltijden.json');
+        if (!res.ok) return;
+        const data = await res.json();
+
+        const geen = data.geen_speelavonden || [];
+        if (geen.length > 0) {
+          listEl.innerHTML = geen.map(item => `<li>${escapeHtml(item.datum || '')}</li>`).join('');
+          noteEl.hidden = false;
+        }
+      } catch (e) {
+        // stil falen: laat het blok verborgen
+      }
+
+      function escapeHtml(s) {
+        return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+    })();
+    </script>
 
 </body>
 </html>
