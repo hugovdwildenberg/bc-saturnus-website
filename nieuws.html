@@ -89,6 +89,7 @@
           <article class="news-item">
             <div class="date">${formatDate(item.date)}</div>
             <h3>${escapeHtml(item.title || 'Zonder titel')}</h3>
+            ${item.image ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title || '')}">` : ''}
             <p>${escapeHtml(item.body || '')}</p>
           </article>
         `).join('');
