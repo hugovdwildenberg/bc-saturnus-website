@@ -48,9 +48,12 @@ collections:
         label: "Contributiebedragen"
         file: "content/contributie.json"
         fields:
-          - label: "Inschrijfkosten", name: "inschrijfkosten", widget: "string" }
-          - label: "Bondsbijdrage", name: "bondsbijdrage", widget: "string" }
-          - label: "Bedragen", name: "items", widget: "list", summary: "{{fields.title}}"
+          - { label: "Inschrijfkosten", name: "inschrijfkosten", widget: "string" }
+          - { label: "Bondsbijdrage", name: "bondsbijdrage", widget: "string" }
+          - label: "Bedragen"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}}"
             fields:
               - { label: "Groep", name: "title", widget: "string" }
               - { label: "Leeftijd", name: "age", widget: "string" }
