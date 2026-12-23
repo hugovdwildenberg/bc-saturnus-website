@@ -732,3 +732,24 @@ section:not(.hero) .btn-secondary:hover {
   border-radius: var(--radius);
   margin: 0.75rem 0 1rem;
 }
+
+/* ============ Geen speelavonden ============ */
+
+.no-play-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.no-play-list li {
+  background: var(--white);
+  border: 1px solid #e5e8ef;
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--navy);
+}
