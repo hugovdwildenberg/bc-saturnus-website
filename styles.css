@@ -708,7 +708,7 @@ section:not(.hero) .btn-secondary:hover {
 .hero--groepsfoto {
   background:
     linear-gradient(135deg, rgba(5, 44, 107, 0.55) 0%, rgba(4, 32, 79, 0.72) 100%),
-    url('images/groepsfoto.jpg') center/cover no-repeat;
+    url('images/leden.jpg') center/cover no-repeat;
 }
 
 .hero--groepsfoto::before {
