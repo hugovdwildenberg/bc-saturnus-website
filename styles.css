@@ -702,3 +702,20 @@ section:not(.hero) .btn-secondary:hover {
   }
   .hero--video-inschrijven::after { display: none; }
 }
+
+/* ============ Hero met groepsfoto (foto's-pagina) ============ */
+
+.hero--groepsfoto {
+  background:
+    linear-gradient(135deg, rgba(5, 44, 107, 0.55) 0%, rgba(4, 32, 79, 0.72) 100%),
+    url('images/groepsfoto.jpg') center/cover no-repeat;
+}
+
+.hero--groepsfoto::before {
+  display: none;
+}
+
+.hero--groepsfoto h1,
+.hero--groepsfoto p {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
