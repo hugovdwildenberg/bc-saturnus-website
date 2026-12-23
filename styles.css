@@ -724,9 +724,11 @@ section:not(.hero) .btn-secondary:hover {
 
 .news-item img {
   display: block;
-  width: 100%;
-  max-height: 320px;
-  object-fit: cover;
+  width: auto;
+  max-width: 100%;
+  max-height: 300px;
+  height: auto;
+  object-fit: contain;
   border-radius: var(--radius);
   margin: 0.75rem 0 1rem;
 }
