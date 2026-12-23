@@ -349,7 +349,7 @@ section {
 /* ============ Footer ============ */
 
 .site-footer {
-  background: var(--navy-dark);
+  background: var(--navy);
   color: #c5d0e0;
   padding: 3rem 0 1.5rem;
 }
