@@ -7,16 +7,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600;700;900&display=swap');
 
 :root {
-  --navy: #0f2547;
-  --navy-dark: #0a1a33;
-  --yellow: #ffc72c;
-  --yellow-dark: #e6ad10;
-  --anthracite: #2b2b2b;
+  --navy: #073B8F;
+  --navy-dark: #052C6B;
+  --yellow: #FFC928;
+  --yellow-dark: #E0AC10;
+  --anthracite: #30343B;
   --grey-light: #f4f6fa;
-  --white: #ffffff;
+  --white: #FFFFFF;
 
-  --font-display: 'Michroma', 'Eurostile', sans-serif;   /* titels: logo + hero-titel */
-  --font-heading: 'Inter', 'Eurostile', sans-serif;       /* kopjes, knoppen, badges etc. */
+  --font-display: 'Michroma', 'Eurostile', sans-serif;
+  --font-heading: 'Inter', 'Eurostile', sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
 
   --radius: 8px;
