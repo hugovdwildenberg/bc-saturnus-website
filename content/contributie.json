@@ -1,0 +1,9 @@
+{
+  "inschrijfkosten": "€8,-",
+  "bondsbijdrage": "€5,- per jaar",
+  "items": [
+    { "title": "Pupillen", "age": "6 t/m 12 jaar", "amount": "€42,50" },
+    { "title": "Junioren", "age": "13 t/m 17 jaar", "amount": "€55,00" },
+    { "title": "Senioren", "age": "18 jaar en ouder", "amount": "€55,00" }
+  ]
+}
