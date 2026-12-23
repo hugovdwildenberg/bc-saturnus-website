@@ -753,3 +753,37 @@ section:not(.hero) .btn-secondary:hover {
   font-weight: 600;
   color: var(--navy);
 }
+
+/* ============ Bestuur / Contact ============ */
+
+.board-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.board-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: 0 2px 12px rgba(7, 59, 143, 0.08);
+  border-top: 4px solid var(--yellow);
+  text-align: center;
+}
+
+.board-card h3 {
+  color: var(--royal);
+  margin-bottom: 0.25rem;
+  font-size: 1.1rem;
+}
+
+.board-card .name {
+  font-weight: 700;
+  color: var(--anthracite);
+  margin-bottom: 0.5rem;
+}
+
+.board-card a {
+  font-size: 0.95rem;
+  word-break: break-word;
+}
