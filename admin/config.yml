@@ -10,10 +10,64 @@ public_folder: "/images/uploads"
 collections:
   - name: "nieuws"
     label: "Nieuws"
-    folder: "content/nieuws"
-    create: true
-    fields:
-      - { label: "Titel", name: "title", widget: "string" }
-      - { label: "Datum", name: "date", widget: "datetime" }
-      - { label: "Afbeelding", name: "image", widget: "image", required: false }
-      - { label: "Inhoud", name: "body", widget: "markdown" }
+    files:
+      - name: "berichten"
+        label: "Nieuwsberichten"
+        file: "content/nieuws.json"
+        fields:
+          - label: "Berichten"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Titel", name: "title", widget: "string" }
+              - { label: "Datum", name: "date", widget: "datetime" }
+              - { label: "Afbeelding (optioneel)", name: "image", widget: "image", required: false }
+              - { label: "Tekst", name: "body", widget: "text" }
+
+  - name: "speeltijden"
+    label: "Speeltijden"
+    files:
+      - name: "tijden"
+        label: "Speeltijden"
+        file: "content/speeltijden.json"
+        fields:
+          - label: "Groepen"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Titel", name: "title", widget: "string" }
+              - { label: "Tijd", name: "time", widget: "string" }
+              - { label: "Omschrijving", name: "description", widget: "text" }
+
+  - name: "contributie"
+    label: "Contributie"
+    files:
+      - name: "bedragen"
+        label: "Contributiebedragen"
+        file: "content/contributie.json"
+        fields:
+          - label: "Inschrijfkosten", name: "inschrijfkosten", widget: "string" }
+          - label: "Bondsbijdrage", name: "bondsbijdrage", widget: "string" }
+          - label: "Bedragen", name: "items", widget: "list", summary: "{{fields.title}}"
+            fields:
+              - { label: "Groep", name: "title", widget: "string" }
+              - { label: "Leeftijd", name: "age", widget: "string" }
+              - { label: "Bedrag per kwartaal", name: "amount", widget: "string" }
+
+  - name: "fotos"
+    label: "Foto's & Activiteiten"
+    files:
+      - name: "albums"
+        label: "Fotoalbums"
+        file: "content/fotos.json"
+        fields:
+          - label: "Albums"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Titel", name: "title", widget: "string" }
+              - { label: "Beschrijving", name: "description", widget: "text" }
+              - { label: "Link", name: "url", widget: "string" }
