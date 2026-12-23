@@ -15,4 +15,5 @@ collections:
     fields:
       - { label: "Titel", name: "title", widget: "string" }
       - { label: "Datum", name: "date", widget: "datetime" }
+      - { label: "Afbeelding", name: "image", widget: "image", required: false }
       - { label: "Inhoud", name: "body", widget: "markdown" }
