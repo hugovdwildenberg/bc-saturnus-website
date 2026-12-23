@@ -46,29 +46,85 @@
     <!-- ============ NIEUWSBERICHTEN ============ -->
     <section id="berichten">
         <div class="container">
-            <div class="news-item">
-                <div class="date">Voorbeeldbericht</div>
-                <h3>Geen speelavonden tijdens de vakantie</h3>
-                <p>Tijdens de schoolvakanties zijn er geen reguliere speelavonden. Houd deze pagina in de gaten voor actuele mededelingen over aangepaste tijden.</p>
+            <div id="news-list">
+                <p>Nieuws wordt geladen…</p>
             </div>
-
-            <div class="news-item">
-                <div class="date">Voorbeeldbericht</div>
-                <h3>RBB-competitie van start</h3>
-                <p>De regionale RBB-competitie is weer begonnen. Onze teams spelen op woensdagavond in Ulvenhout (Sporthal Jeugdland). Kom gerust een keer kijken ter ondersteuning!</p>
-            </div>
-
-            <div class="news-item">
-                <div class="date">Voorbeeldbericht</div>
-                <h3>Nieuwe shuttles aangeschaft</h3>
-                <p>Wij hebben nieuwe shuttles aangeschaft voor de trainingen en speelavonden. Iedereen kan weer met goed materiaal aan de slag.</p>
-            </div>
-
-            <p style="margin-top: 2rem; text-align: center;">
-                <em>Deze berichten zijn voorbeelden. Later kun je ze eenvoudig beheren via het CMS.</em>
-            </p>
         </div>
     </section>
+
+    <script>
+    (async function () {
+      const repo = 'hugovdwildenberg/bc-saturnus-website';
+      const branch = 'main';
+      const folder = 'content/nieuws';
+
+      const listEl = document.getElementById('news-list');
+
+      try {
+        // 1. Haal de lijst met bestanden op uit de folder
+        const res = await fetch(`https://api.github.com/repos/${repo}/contents/${folder}?ref=${branch}`);
+        if (!res.ok) throw new Error('Kon nieuws niet ophalen');
+        const files = await res.json();
+
+        // 2. Filter alleen .md bestanden
+        const mdFiles = files.filter(f => f.name.endsWith('.md'));
+
+        if (mdFiles.length === 0) {
+          listEl.innerHTML = '<p>Er zijn nog geen nieuwsberichten.</p>';
+          return;
+        }
+
+        // 3. Haal elk bestand op en parse de frontmatter
+        const items = await Promise.all(mdFiles.map(async (file) => {
+          const raw = await fetch(file.download_url).then(r => r.text());
+          const { data, body } = parseFrontmatter(raw);
+          return { ...data, body, name: file.name };
+        }));
+
+        // 4. Sorteer op datum (nieuwste eerst)
+        items.sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
+
+        // 5. Render
+        listEl.innerHTML = items.map(item => `
+          <article class="news-item">
+            <div class="date">${formatDate(item.date)}</div>
+            <h3>${escapeHtml(item.title || 'Zonder titel')}</h3>
+            <p>${escapeHtml(item.body || '')}</p>
+          </article>
+        `).join('');
+      } catch (err) {
+        listEl.innerHTML = `<p>Er ging iets mis bij het laden van nieuws: ${err.message}</p>`;
+      }
+
+      // Eenvoudige frontmatter-parser voor YAML tussen --- en ---
+      function parseFrontmatter(text) {
+        const match = text.match(/^---\s*([\s\S]*?)\s*---\s*([\s\S]*)$/);
+        if (!match) return { data: {}, body: text.trim() };
+        const data = {};
+        match[1].split('\n').forEach(line => {
+          const idx = line.indexOf(':');
+          if (idx > -1) {
+            const key = line.slice(0, idx).trim();
+            let val = line.slice(idx + 1).trim();
+            val = val.replace(/^["']|["']$/g, '');
+            data[key] = val;
+          }
+        });
+        return { data, body: match[2].trim() };
+      }
+
+      function formatDate(d) {
+        if (!d) return '';
+        const date = new Date(d);
+        if (isNaN(date)) return d;
+        return date.toLocaleDateString('nl-NL', { day: 'numeric', month: 'long', year: 'numeric' });
+      }
+
+      function escapeHtml(s) {
+        return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+    })();
+    </script>
 
     <!-- ============ FOOTER ============ -->
     <footer class="site-footer" id="contact">
