@@ -719,3 +719,14 @@ section:not(.hero) .btn-secondary:hover {
 .hero--groepsfoto p {
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
 }
+
+/* ============ Nieuwsafbeelding ============ */
+
+.news-item img {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin: 0.75rem 0 1rem;
+}
