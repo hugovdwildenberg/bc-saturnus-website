@@ -1,35 +1,8 @@
-backend:
-  name: github
-  repo: hugovdwildenberg/bc-saturnus-website
-  branch: main
-  base_url: https://sveltia-cms-auth.hugovdw007.workers.dev
-
-media_folder: "images/uploads"
-public_folder: "/images/uploads"
-
-collections:
-  - name: "nieuws"
-    label: "Nieuws"
-    files:
-      - name: "berichten"
-        label: "Nieuwsberichten"
-        file: "content/nieuws.json"
-        fields:
-          - label: "Berichten"
-            name: "items"
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - { label: "Titel", name: "title", widget: "string" }
-              - { label: "Datum", name: "date", widget: "datetime" }
-              - { label: "Afbeelding (optioneel)", name: "image", widget: "image", required: false }
-              - { label: "Tekst", name: "body", widget: "text" }
-
   - name: "speeltijden"
     label: "Speeltijden"
     files:
       - name: "tijden"
-        label: "Speeltijden"
+        label: "Speeltijden & geen speelavonden"
         file: "content/speeltijden.json"
         fields:
           - label: "Groepen"
@@ -40,37 +13,10 @@ collections:
               - { label: "Titel", name: "title", widget: "string" }
               - { label: "Tijd", name: "time", widget: "string" }
               - { label: "Omschrijving", name: "description", widget: "text" }
-
-  - name: "contributie"
-    label: "Contributie"
-    files:
-      - name: "bedragen"
-        label: "Contributiebedragen"
-        file: "content/contributie.json"
-        fields:
-          - { label: "Inschrijfkosten", name: "inschrijfkosten", widget: "string" }
-          - { label: "Bondsbijdrage", name: "bondsbijdrage", widget: "string" }
-          - label: "Bedragen"
-            name: "items"
+          - label: "Geen speelavonden"
+            name: "geen_speelavonden"
             widget: "list"
-            summary: "{{fields.title}}"
+            summary: "{{fields.datum}}"
+            required: false
             fields:
-              - { label: "Groep", name: "title", widget: "string" }
-              - { label: "Leeftijd", name: "age", widget: "string" }
-              - { label: "Bedrag per kwartaal", name: "amount", widget: "string" }
-
-  - name: "fotos"
-    label: "Foto's & Activiteiten"
-    files:
-      - name: "albums"
-        label: "Fotoalbums"
-        file: "content/fotos.json"
-        fields:
-          - label: "Albums"
-            name: "items"
-            widget: "list"
-            summary: "{{fields.title}}"
-            fields:
-              - { label: "Titel", name: "title", widget: "string" }
-              - { label: "Beschrijving", name: "description", widget: "text" }
-              - { label: "Link", name: "url", widget: "string" }
+              - { label: "Datum", name: "datum", widget: "string" }
