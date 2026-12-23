@@ -10,5 +10,14 @@
       "time": "Maandag 20:00 - 22:30",
       "description": "Vanaf 18 jaar. Een gezellige speelavond waarin je vrij kunt spelen met andere leden."
     }
+  ],
+  "geen_speelavonden": [
+    { "datum": "Maandag 13 oktober 2025" },
+    { "datum": "Maandag 22 december 2025" },
+    { "datum": "Maandag 29 december 2025" },
+    { "datum": "Maandag 16 februari 2026" },
+    { "datum": "Maandag 6 april 2026" },
+    { "datum": "Maandag 27 april 2026" },
+    { "datum": "Maandag 25 mei 2026" }
   ]
 }
