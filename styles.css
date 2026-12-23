@@ -639,3 +639,66 @@ section:not(.hero) .btn-secondary:hover {
   }
   .hero--video::after { display: none; }
 }
+
+/* ============ Hero met video (inschrijfpagina) ============ */
+
+.hero--video-inschrijven {
+  background: var(--navy);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero--video-inschrijven::before {
+  display: none;
+}
+
+.hero--video-inschrijven .hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+  /* Portrait-video wordt hier ingesneden tot het liggende hero-vak */
+}
+
+.hero--video-inschrijven::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(5, 44, 107, 0.55) 0%, rgba(4, 32, 79, 0.72) 100%);
+  z-index: -1;
+}
+
+.hero--video-inschrijven .container {
+  position: relative;
+  z-index: 1;
+}
+
+.hero--video-inschrijven h1,
+.hero--video-inschrijven p {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+/* Mobiel + reduced motion: alleen de poster tonen */
+@media (max-width: 768px) {
+  .hero--video-inschrijven .hero-video { display: none; }
+  .hero--video-inschrijven {
+    background:
+      linear-gradient(135deg, rgba(5, 44, 107, 0.55) 0%, rgba(4, 32, 79, 0.72) 100%),
+      url('images/hero-badminton-2.jpg') center/cover no-repeat;
+  }
+  .hero--video-inschrijven::after { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero--video-inschrijven .hero-video { display: none; }
+  .hero--video-inschrijven {
+    background:
+      linear-gradient(135deg, rgba(5, 44, 107, 0.55) 0%, rgba(4, 32, 79, 0.72) 100%),
+      url('images/hero-badminton-2.jpg') center/cover no-repeat;
+  }
+  .hero--video-inschrijven::after { display: none; }
+}
