@@ -5,8 +5,8 @@
    Fonts: Michroma (titels/logo), Inter (rest)
    ============================================ */
 
-/* Stack Sans Headline toevoegen */
-@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&display=swap');
+/* Mueso Moderno Headline toevoegen */
+@import url('https://fonts.googleapis.com/css2?family=MuseoModerno:ital,wght@0,100..900;1,100..900&display=swap');
 
 /* LT Wave varianten */
 @font-face {
@@ -53,7 +53,7 @@
   --grey-light: #f4f6fa;
   --white: #FAF9F6;
 
-  --font-display: 'LT Wave Medium Italic', 'Michroma', sans-serif;
+    --font-display: 'MuseoModerno', 'LT Wave Medium Italic', 'Michroma', sans-serif;
   --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
 
