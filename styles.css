@@ -8,6 +8,31 @@
 /* Stack Sans Headline toevoegen */
 @import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&display=swap');
 
+/* LT Wave varianten */
+@font-face {
+  font-family: 'LT Wave Text';
+  src: url('fonts/LTWaveText-Black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LT Wave';
+  src: url('fonts/LTWave-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LT Wave UI';
+  src: url('fonts/LTWaveUI-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   /* Primaire donkere kleur (header, footer, diepe vlakken) */
   --navy: #073B8F;
@@ -26,7 +51,7 @@
   --grey-light: #f4f6fa;
   --white: #FAF9F6;
 
-  --font-display: 'Stack Sans Headline', 'Michroma', 'Eurostile', sans-serif;
+  --font-display: 'LT Wave UI', 'Michroma', sans-serif;
   --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
 
