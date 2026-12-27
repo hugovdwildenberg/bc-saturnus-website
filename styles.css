@@ -18,6 +18,23 @@
 }
 
 @font-face {
+  font-family: 'LT Wave Mono Medium';
+  src: url('fonts/LTWaveMono-Medium.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LT Alt Black';
+  src: url('fonts/LTWaveAlt-Black.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+@font-face {
   font-family: 'LT Wave';
   src: url('fonts/LTWave-Bold.otf') format('opentype');
   font-weight: 700;
@@ -51,7 +68,7 @@
   --grey-light: #f4f6fa;
   --white: #FAF9F6;
 
-  --font-display: 'LT Wave Text', 'Michroma', sans-serif;
+  --font-display: 'LT Wave Mono Medium', 'Michroma', sans-serif;
   --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
 
