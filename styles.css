@@ -310,8 +310,6 @@ section {
   box-shadow: 0 2px 12px rgba(7, 59, 143, 0.08);
   border-top: 4px solid var(--yellow);
   transition: transform 0.2s, box-shadow 0.2s;
-  display: flex;
-  flex-direction: column;
 }
 
 .card:hover {
@@ -322,9 +320,6 @@ section {
 .card h3 {
   color: var(--royal);
   margin-bottom: 0.75rem;
-  min-height: 2.4em; /* houdt 2 regels ruimte aan, zodat teksten op dezelfde hoogte starten */
-  display: flex;
-  align-items: flex-end;
 }
 
 .card p {
