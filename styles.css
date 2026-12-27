@@ -878,3 +878,24 @@ section:not(.hero) .btn-secondary:hover {
     padding: 1.25rem;
   }
 }
+
+/* ============ Social media als apart gecentreerd blok ============ */
+
+.social-section {
+  padding-top: 0;
+}
+
+.social-box--centered {
+  max-width: 560px;
+  margin: 0 auto;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  border-left: none;
+  border-top: 4px solid var(--yellow);
+  padding: 2rem 1.75rem;
+}
+
+.social-box--centered .social-links {
+  justify-content: center;
+}
