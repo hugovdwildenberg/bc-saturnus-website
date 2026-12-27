@@ -147,17 +147,16 @@ a:hover { color: var(--royal-dark); }
   flex-shrink: 0;
 }
 
-.logo span {
+.logo > span {
   color: var(--yellow);
   transition: color 0.2s;
 }
 
-/* Inverse kleuren bij hover over het logo */
 .logo:hover {
   color: var(--yellow);
 }
 
-.logo:hover span {
+.logo:hover > span {
   color: var(--white);
 }
 
@@ -433,23 +432,24 @@ section {
   color: var(--white);
 }
 
+.footer-logo {
+  height: 2.25rem;
+  width: auto;
+  display: block;
+  flex-shrink: 0;
+}
+
 .footer-logo-text {
   font-family: var(--font-display);
   font-weight: 600;
   font-style: italic;
   font-size: 1.35rem;
-  letter-spacing: 1px;
+  letter-spacing: 0.5px;
   line-height: 1;
   color: var(--white);
-  transition: color 0.2s;
-}
-
-.footer-logo-text {
-  font-family: var(--font-display);
-  font-size: 1.35rem;
-  letter-spacing: 1px;
-  line-height: 1;
-  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
   transition: color 0.2s;
 }
 
