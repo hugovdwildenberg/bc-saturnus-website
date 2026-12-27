@@ -107,6 +107,7 @@ a:hover { color: var(--royal-dark); }
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  transition: color 0.2s;
 }
 
 .logo-icon {
@@ -118,6 +119,16 @@ a:hover { color: var(--royal-dark); }
 
 .logo span {
   color: var(--yellow);
+  transition: color 0.2s;
+}
+
+/* Inverse kleuren bij hover over het logo */
+.logo:hover {
+  color: var(--yellow);
+}
+
+.logo:hover span {
+  color: var(--white);
 }
 
 .main-nav ul {
@@ -212,14 +223,14 @@ a:hover { color: var(--royal-dark); }
 .btn-primary {
   background: var(--yellow);
   color: var(--navy);
-  box-shadow: 0 4px 12px rgba(255, 201, 40, 0.35);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
 }
 
 .btn-primary:hover {
   background: var(--yellow-dark);
   color: var(--navy);
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(255, 201, 40, 0.5);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
 }
 
 .btn-secondary {
@@ -557,26 +568,6 @@ section:not(.hero) .btn-secondary:hover {
 
 @media (max-width: 640px) {
   .map-embed iframe { height: 280px; }
-}/* ============ Kaart (Google Maps) ============ */
-
-.map-embed {
-  position: relative;
-  width: 100%;
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: 0 4px 20px rgba(7, 59, 143, 0.12);
-  margin-top: 1.5rem;
-}
-
-.map-embed iframe {
-  display: block;
-  width: 100%;
-  height: 380px;
-  border: 0;
-}
-
-@media (max-width: 640px) {
-  .map-embed iframe { height: 280px; }
 }
 
 /* ============ Hero met video ============ */
@@ -640,7 +631,7 @@ section:not(.hero) .btn-secondary:hover {
   .hero--video::after { display: none; }
 }
 
-/* ============ Hero met video (inschrijfpagina) ============ */
+/* ============ Hero met video (inschrijfpagina / nieuws) ============ */
 
 .hero--video-inschrijven {
   background: var(--navy);
@@ -732,4 +723,3 @@ section:not(.hero) .btn-secondary:hover {
   border-radius: var(--radius);
   margin: 0.75rem 0 1rem;
 }
-
