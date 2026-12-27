@@ -879,23 +879,38 @@ section:not(.hero) .btn-secondary:hover {
   }
 }
 
-/* ============ Social media als apart gecentreerd blok ============ */
+/* ============ Social media sectie ============ */
 
-.social-section {
-  padding-top: 0;
+.social-channels {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
 }
 
-.social-box--centered {
-  max-width: 560px;
-  margin: 0 auto;
-  flex-direction: column;
-  text-align: center;
-  justify-content: center;
-  border-left: none;
+.social-channel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--white);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.9rem 1.5rem;
+  border-radius: var(--radius);
   border-top: 4px solid var(--yellow);
-  padding: 2rem 1.75rem;
+  box-shadow: 0 2px 12px rgba(7, 59, 143, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.social-box--centered .social-links {
-  justify-content: center;
+.social-channel:hover {
+  color: var(--navy);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(7, 59, 143, 0.12);
+}
+
+.social-channel .social-link {
+  width: 2.5rem;
+  height: 2.5rem;
+  pointer-events: none;
 }
