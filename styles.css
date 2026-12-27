@@ -9,16 +9,16 @@
 
 :root {
   /* Primaire donkere kleur (header, footer, diepe vlakken) */
-  --navy: #052C6B;
-  --navy-dark: #04204F;
+  --navy: #725E54;
+  --navy-dark: #725E54;
 
   /* Secundair blauw (Royal Blue) */
   --royal: #073B8F;
   --royal-dark: #052C6B;
 
   /* Accent */
-  --yellow: #FFC928;
-  --yellow-dark: #E0AC10;
+  --yellow: #FFE70A;
+  --yellow-dark: #E0CA00;
 
   /* Neutralen */
   --anthracite: #30343B;
