@@ -23,14 +23,14 @@
   /* Neutralen */
   --anthracite: #30343B;
   --grey-light: #f4f6fa;
-  --white: #F2F2F0;
+  --white: #FAF9F6;
 
   --font-display: 'Michroma', 'Eurostile', sans-serif;
   --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
 
   --radius: 8px;
-  --max-width: 1200px;
+  --max-width: 1400px;
 }
 
 * { box-sizing: border-box; }
