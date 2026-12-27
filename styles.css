@@ -978,3 +978,56 @@ section:not(.hero) .btn-secondary:hover {
   fill: currentColor;
   flex-shrink: 0;
 }
+
+/* ============ Recht-naar-italic effect voor BC Saturnus ============ */
+
+.logo-letters,
+.footer-logo-letters {
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.logo-letters span,
+.footer-logo-letters span {
+  display: inline-block;
+  transform-origin: bottom center;
+  transition: transform 0.2s ease;
+}
+
+/* 11 tekens in "BC Saturnus" (inclusief spatie) */
+.logo-letters span:nth-child(1),
+.footer-logo-letters span:nth-child(1)  { transform: skewX(0deg); }
+.logo-letters span:nth-child(2),
+.footer-logo-letters span:nth-child(2)  { transform: skewX(0deg); }
+.logo-letters span:nth-child(3),
+.footer-logo-letters span:nth-child(3)  { transform: skewX(0deg); }
+.logo-letters span:nth-child(4),
+.footer-logo-letters span:nth-child(4)  { transform: skewX(-3deg); }
+.logo-letters span:nth-child(5),
+.footer-logo-letters span:nth-child(5)  { transform: skewX(-6deg); }
+.logo-letters span:nth-child(6),
+.footer-logo-letters span:nth-child(6)  { transform: skewX(-9deg); }
+.logo-letters span:nth-child(7),
+.footer-logo-letters span:nth-child(7)  { transform: skewX(-12deg); }
+.logo-letters span:nth-child(8),
+.footer-logo-letters span:nth-child(8)  { transform: skewX(-15deg); }
+.logo-letters span:nth-child(9),
+.footer-logo-letters span:nth-child(9)  { transform: skewX(-18deg); }
+.logo-letters span:nth-child(10),
+.footer-logo-letters span:nth-child(10) { transform: skewX(-21deg); }
+.logo-letters span:nth-child(11),
+.footer-logo-letters span:nth-child(11) { transform: skewX(-24deg); }
+
+/* Kleurbehoud: BC wit, Saturnus geel */
+.logo-letters span:nth-child(n+4),
+.footer-logo-letters span:nth-child(n+4) {
+  color: var(--yellow);
+}
+
+/* Bij hover het logo: inverse kleuren (bestaand gedrag) */
+.logo:hover .logo-letters span:nth-child(-n+3) {
+  color: var(--yellow);
+}
+.logo:hover .logo-letters span:nth-child(n+4) {
+  color: var(--white);
+}
