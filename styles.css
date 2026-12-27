@@ -616,7 +616,7 @@ section:not(.hero) .btn-secondary:hover {
 /* ============ Sfeerbeeld (optie A) ============ */
 
 .feature-image {
-  padding: 0;
+  padding: 0 0 2.5rem;
 }
 
 .feature-image img {
@@ -943,11 +943,12 @@ section:not(.hero) .btn-secondary:hover {
   pointer-events: none;
 }
 
-/* ============ Social hint (homepage) ============ */
+/* ============ Social hint ============ */
 
 .social-hint {
   text-align: center;
-  margin-top: 2rem;
+  margin-top: 1.25rem;
+  margin-bottom: 0;
   font-size: 0.95rem;
   color: var(--anthracite);
 }
