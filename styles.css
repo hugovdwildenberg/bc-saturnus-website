@@ -5,8 +5,8 @@
    Fonts: Michroma (titels/logo), Inter (rest)
    ============================================ */
 
-/* Mueso Moderno Headline toevoegen */
-@import url('https://fonts.googleapis.com/css2?family=MuseoModerno:ital,wght@0,100..900;1,100..900&display=swap');
+/*Font Headline toevoegen */
+@import url('https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&display=swap');
 
 /* LT Wave varianten */
 @font-face {
@@ -53,7 +53,7 @@
   --grey-light: #f4f6fa;
   --white: #FAF9F6;
 
-  --font-display: 'MuseoModerno', 'LT Wave Medium Italic', 'Michroma', sans-serif;
+  --font-display: 'Geist', 'MuseoModerno', 'LT Wave Medium Italic', 'Michroma', sans-serif;
   --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
 
@@ -84,7 +84,7 @@ h1, h2, h3, h4 {
 h1 {
   font-family: var(--font-display);
   font-size: 2.5rem;
-  font-weight: 400;
+  font-weight: 600;
   font-style: italic;
 }
 
@@ -129,7 +129,8 @@ a:hover { color: var(--royal-dark); }
 
 .logo {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 600;
+  font-style: italic;
   font-size: 1.5rem;
   color: var(--white);
   letter-spacing: 1px;
@@ -432,11 +433,15 @@ section {
   color: var(--white);
 }
 
-.footer-logo {
-  height: 2.25rem;
-  width: auto;
-  display: block;
-  flex-shrink: 0;
+.footer-logo-text {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-style: italic;
+  font-size: 1.35rem;
+  letter-spacing: 1px;
+  line-height: 1;
+  color: var(--white);
+  transition: color 0.2s;
 }
 
 .footer-logo-text {
