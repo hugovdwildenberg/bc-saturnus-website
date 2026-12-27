@@ -1031,3 +1031,26 @@ section:not(.hero) .btn-secondary:hover {
 .logo:hover .logo-letters span:nth-child(n+4) {
   color: var(--white);
 }
+
+
+.hero-letters {
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.hero-letters span {
+  display: inline-block;
+  transform-origin: bottom center;
+}
+
+.hero-letters span:nth-child(1)  { transform: skewX(0deg); }
+.hero-letters span:nth-child(2)  { transform: skewX(0deg); }
+.hero-letters span:nth-child(3)  { transform: skewX(0deg); }
+.hero-letters span:nth-child(4)  { transform: skewX(-3deg); }
+.hero-letters span:nth-child(5)  { transform: skewX(-6deg); }
+.hero-letters span:nth-child(6)  { transform: skewX(-9deg); }
+.hero-letters span:nth-child(7)  { transform: skewX(-12deg); }
+.hero-letters span:nth-child(8)  { transform: skewX(-15deg); }
+.hero-letters span:nth-child(9)  { transform: skewX(-18deg); }
+.hero-letters span:nth-child(10) { transform: skewX(-21deg); }
+.hero-letters span:nth-child(11) { transform: skewX(-24deg); }
