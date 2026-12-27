@@ -5,7 +5,8 @@
    Fonts: Michroma (titels/logo), Inter (rest)
    ============================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600;700;900&display=swap');
+/* Stack Sans Headline toevoegen */
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&display=swap');
 
 :root {
   /* Primaire donkere kleur (header, footer, diepe vlakken) */
@@ -25,7 +26,7 @@
   --grey-light: #f4f6fa;
   --white: #FAF9F6;
 
-  --font-display: 'Michroma', 'Eurostile', sans-serif;
+  --font-display: 'Stack Sans Headline', 'Michroma', 'Eurostile', sans-serif;
   --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
 
