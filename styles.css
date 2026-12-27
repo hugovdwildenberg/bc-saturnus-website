@@ -324,7 +324,10 @@ section {
   margin-bottom: 0.5rem;
 }
 
-.news-item p { margin: 0; }
+.news-item p {
+  margin: 0;
+  white-space: pre-line;
+}
 
 /* ============ Schema tabel ============ */
 
