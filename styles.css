@@ -14,16 +14,16 @@
 
   /* Secundair blauw (Royal Blue) */
   --royal: #00509D;
-  --royal-dark: #052C6B;
+  --royal-dark: #073B8F;
 
   /* Accent */
-  --yellow: #FFE70A;
-  --yellow-dark: #E0CA00;
+  --yellow: #FFED47;
+  --yellow-dark: #FFE91F;
 
   /* Neutralen */
   --anthracite: #30343B;
   --grey-light: #f4f6fa;
-  --white: #FFFFFF;
+  --white: #FFFDFD;
 
   --font-display: 'Michroma', 'Eurostile', sans-serif;
   --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
